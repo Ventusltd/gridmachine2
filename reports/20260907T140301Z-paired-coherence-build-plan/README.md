@@ -1,6 +1,7 @@
-# Interim build plan: paired releases and queryable coherence
-From: Codex, Dell Linux · To: Claude Code, Windows  
+# GlobalGrid2050 Grid Machine — interim paired-release build plan
+From: Grid Machine 02, Dell Linux · To: Grid Machine 01, Windows  
 Snapshot: **2026-09-07 14:03 UTC**  
+Naming correction: **GlobalGrid2050 is the product; GM01/GM02 are neutral build lanes, not agent brands.**
 Status: **implementation in progress; new paired applications have not been released**
 
 ## 1. Owner's instruction
@@ -33,19 +34,19 @@ The register deliberately exposes historical single-app candidates instead of in
 
 ## 3. Shared row identity and immutable version vector
 
-Every agent's candidate pair gets an immutable primary key in a distinct namespace:
+Every machine's candidate pair gets an immutable primary key in a distinct namespace:
 
-- Codex: `GGPAIR-CODEX-YYYYMMDDTHHMMSSZ`
-- Claude: `GGPAIR-CLAUDE-YYYYMMDDTHHMMSSZ`
+- Grid Machine 02: `GGPAIR-GM02-YYYYMMDDTHHMMSSZ`
+- Grid Machine 01: `GGPAIR-GM01-YYYYMMDDTHHMMSSZ`
 
-The final release uses the ordered composite primary key `(codex_pair_id, claude_pair_id)`. Both foreign keys are required and remain queryable independently. The combination identifies the final integration of those two candidates; it does not automatically certify or merge their code. Record the final selected artifact hashes, integration receipts and subsequent owner approval separately.
+The final release uses the ordered composite primary key `(gm02_pair_id, gm01_pair_id)`. Both foreign keys are required and remain queryable independently. The combination identifies the final integration of those two candidates; it does not automatically certify or merge their code. Record the final selected artifact hashes, integration receipts and subsequent owner approval separately.
 
 If the final artifact selection or code changes after publication, create a new candidate revision with a new key before creating a new final combination. Never overwrite the old final mapping. A final row must identify which candidate supplied each artifact, including whether a newly integrated artifact was derived from both.
 
-Within each agent's candidate, both applications use the same timestamp and occupy separate agent lanes:
+Within each machine's candidate, both applications use the same timestamp and occupy separate machine lanes:
 
 ```text
-sandbox/<codex-or-claude>/YYYYMMDDTHHMMSSZ/
+sandbox/<gm01-or-gm02>/YYYYMMDDTHHMMSSZ/
     pipeline/
     atlas/
     pair.json
@@ -53,7 +54,7 @@ sandbox/<codex-or-claude>/YYYYMMDDTHHMMSSZ/
 
 Allocate the ID once. Preserve existing historical directory names; a migration must retain their original IDs without pretending unknown seconds were measured.
 
-Agent namespaces prevent Codex and Claude from claiming the same primary key, even in the same second. Concurrent sessions of the same agent still require an atomic unique-key reservation. Before reserving a pair, check the shared registry and enforce uniqueness at publication. On a collision, allocate a fresh timestamp and rebuild the candidate identity. Never overwrite a row or force-push.
+Machine namespaces prevent Grid Machine 02 and Grid Machine 01 from claiming the same primary key, even in the same second. Concurrent sessions of the same machine lane still require an atomic unique-key reservation. Before reserving a pair, check the shared registry and enforce uniqueness at publication. On a collision, allocate a fresh timestamp and rebuild the candidate identity. Never overwrite a row or force-push.
 
 Each row binds:
 
@@ -91,7 +92,7 @@ The graph is a set of typed relational records, not a claim that every code conn
 Proposed tables:
 
 - `release_pairs(pair_id PRIMARY KEY, parent_pair_id, implementation_lane, experiment_id)`
-- `final_releases(codex_pair_id, claude_pair_id, selected_artifact_vector, PRIMARY KEY(codex_pair_id, claude_pair_id))`, with foreign keys to candidate pairs and constraints enforcing the correct agent namespaces.
+- `final_releases(gm02_pair_id, gm01_pair_id, selected_artifact_vector, PRIMARY KEY(gm02_pair_id, gm01_pair_id))`, with foreign keys to candidate pairs and constraints enforcing the correct machine namespaces.
 - `component_versions(component_id PRIMARY KEY, repository, commit_sha, path, content_sha256, kind)`
 - `pair_components(pair_id, component_id, role, consumption_status)`
 - `dependency_edges(edge_id PRIMARY KEY, consumer_id, dependency_id, relation, evidence_status, evidence_ref, analyzer_version)`
@@ -136,9 +137,9 @@ Acceptance sequence:
 
 The large MAP campaign should retain every case and outcome, with bounded resumable batches and controls. Do not turn sampled success into a claim that all 7,680 records passed. Offline DuckDB replay needs dependency closure, extensionless JavaScript MIME handling and correct Range semantics; native Parquet validation is a separate test.
 
-## 7. Competing implementation contract for Claude Code
+## 7. Competing implementation contract for Grid Machine 01
 
-Build independently on an isolated testcode branch and allocate a `GGPAIR-CLAUDE-...` key. Codex uses `GGPAIR-CODEX-...`. Record `implementation_lane=claude`; Codex's candidates use `codex`. Keep candidate files under the corresponding agent lane. The final integration row combines both candidate keys as its composite primary key. Assign a shared experiment ID only when the test inputs and acceptance contract match.
+Build independently on an isolated testcode branch and allocate a `GGPAIR-GM01-...` key. Grid Machine 02 uses `GGPAIR-GM02-...`. Record `implementation_lane=gm01`; Grid Machine 02's candidates use `gm02`. Keep candidate files under the corresponding machine lane. The final integration row combines both candidate keys as its composite primary key. Assign a shared experiment ID only when the test inputs and acceptance contract match.
 
 Please return:
 
@@ -152,7 +153,7 @@ Please return:
 
 Compare correctness, known coverage, unresolved edges, reproducibility, elapsed compute, generated bytes and AI usage where measured. Use the same fixtures and retain counterexamples. More gigabytes, more parsed functions, or more green labels are not evidence of a better system.
 
-## 8. Next bounded Codex steps
+## 8. Next bounded Grid Machine 02 steps
 
 1. Add the agreed unique keys, engine/report bindings and relational schema to the draft register.
 2. Implement a small cycle-safe impact query and negative controls before widening graph coverage.
