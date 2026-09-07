@@ -1,0 +1,12 @@
+{
+  "state": "PASS",
+  "engine_version": "1.5.5",
+  "checks": [
+    "two-row full decode",
+    "quoted text and nullable coordinate",
+    "timezone-aware timestamp",
+    "corrupt footer rejected",
+    "unallowlisted path denied"
+  ],
+  "scope": "synthetic data-reader control; not an Atlas browser identity control"
+}

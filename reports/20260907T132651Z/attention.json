@@ -1,0 +1,15 @@
+{
+  "CODEX_ATTENTION_REQUIRED": true,
+  "reasons": [
+    "globalgrid2050: local HEAD differs from fetched remote HEAD; tests must identify which they cover",
+    "pipelinenews: local HEAD differs from fetched remote HEAD; tests must identify which they cover",
+    "gridatlas: local HEAD differs from fetched remote HEAD; tests must identify which they cover",
+    "gridatlas: remote CI 34123493799 202608312212 GridAtlas cartridge proof concluded failure",
+    "spiders: local HEAD differs from fetched remote HEAD; tests must identify which they cover",
+    "data-gridatlas: remote CI 34100767450 202608301931 Layer fidelity, V8 origin vs V9 delivery concluded failure",
+    "data-gridatlas: remote CI 34020600176 202608301931 Layer fidelity, V8 origin vs V9 delivery concluded failure",
+    "https://ventusltd.github.io/pipelinenews/: HTTP check failed"
+  ],
+  "cadence_unchanged": true,
+  "observed": "2026-09-07T13:25:37.878959+00:00"
+}

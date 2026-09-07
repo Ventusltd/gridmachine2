@@ -1,0 +1,332 @@
+{
+  "run": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-maps-20260907T131912121040Z",
+  "started": "2026-09-07T13:19:14.144Z",
+  "lane": "maps",
+  "cases": [
+    {
+      "key": "9873|https://ventusltd.github.io/gridatlas/atlas/?repd_ref=9873&technology=wind_offshore&latitude=56.4431397&longitude=-1.4664021&zoom=12",
+      "item": {
+        "ref": "9873",
+        "href": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=9873&technology=wind_offshore&latitude=56.4431397&longitude=-1.4664021&zoom=12",
+        "name": "Berwick Bank Offshore Wind Farm\nPROJECT RECORD"
+      },
+      "started": "2026-09-07T13:20:00.018Z",
+      "snapshot": {
+        "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=9873&technology=wind_offshore&latitude=56.4431397&longitude=-1.4664021&zoom=12",
+        "generation": "202609060259",
+        "nearest_distances": [],
+        "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+        "rendered_answer": "Nearest 400 kV substation: Torness Substation \u00b7 78.96 km straight \u00b7 ~98.3 km corridor estimate (\u00d71.245, 73% of GB transmission cable circuits within 15% of published length, 59 distinct site pairs). Indicative highway-corridor screening only. Not a connection offer, not a constructability assessment and not a consenting design. Calibrated on cable circuits, which follow the highway network. Overhead line crosses open country and measures 1.13; this factor is not applied to an overhead-line question.\n\nScope: nearest of the 278 mapped substations at 400 kV or above that this search could see; the operator publishes 355 connection points at that class and 214 of them carry coordinates, so 141 cannot be",
+        "identity": {
+          "status": "RESOLVED",
+          "repd_ref": "9873",
+          "mapped": true,
+          "longitude": -1.466402,
+          "latitude": 56.443139,
+          "source": "OFFICIAL_ACTIVE_REGISTER"
+        },
+        "engine": {
+          "installed": true,
+          "links_drawn": 0,
+          "nearest_km": null,
+          "selection_name": "Deep-linked project",
+          "failures": [],
+          "origin_source": "link-supplied-register-verified",
+          "project_layer": "wind"
+        },
+        "map": {
+          "zoom": 12,
+          "center": {
+            "lng": -1.4664020000000164,
+            "lat": 56.443139
+          },
+          "canvas": true,
+          "style_loaded": true
+        },
+        "answer_visible": true,
+        "failure_card": false
+      },
+      "outcome": "ENGINE_NOT_CONFIRMED",
+      "errors": [],
+      "failed_requests": [
+        {
+          "url": "https://tiles-c.basemaps.cartocdn.com/vectortiles/carto.streets/v1/6/31/19.mvt",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://tiles-d.basemaps.cartocdn.com/vectortiles/carto.streets/v1/6/31/20.mvt",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "finished": "2026-09-07T13:21:03.507Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-maps-20260907T131912121040Z"
+    },
+    {
+      "key": "13429|https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13429&technology=wind_offshore",
+      "item": {
+        "ref": "13429",
+        "href": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13429&technology=wind_offshore",
+        "name": "Ossian\nPROJECT RECORD"
+      },
+      "started": "2026-09-07T13:21:03.643Z",
+      "snapshot": {
+        "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13429&technology=wind_offshore",
+        "generation": "202609060259",
+        "nearest_distances": [],
+        "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+        "rendered_answer": null,
+        "identity": {
+          "status": "FAILED",
+          "repd_ref": "13429",
+          "mapped": false,
+          "longitude": null,
+          "latitude": null,
+          "source": "ACTIVE_REGISTER_CHECK_FAILED"
+        },
+        "engine": {
+          "installed": true,
+          "links_drawn": 0,
+          "failures": [],
+          "project_layer": null
+        },
+        "map": {
+          "zoom": 4.2,
+          "center": {
+            "lng": -3.5,
+            "lat": 54
+          },
+          "canvas": true,
+          "style_loaded": true
+        },
+        "answer_visible": false,
+        "failure_card": true
+      },
+      "outcome": "ENGINE_NOT_CONFIRMED",
+      "errors": [],
+      "failed_requests": [],
+      "finished": "2026-09-07T13:21:16.812Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-maps-20260907T131912121040Z"
+    },
+    {
+      "key": "13432|https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13432&technology=wind_offshore",
+      "item": {
+        "ref": "13432",
+        "href": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13432&technology=wind_offshore",
+        "name": "Marram\nPROJECT RECORD"
+      },
+      "started": "2026-09-07T13:21:16.921Z",
+      "snapshot": {
+        "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=13432&technology=wind_offshore",
+        "generation": "202609060259",
+        "nearest_distances": [],
+        "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+        "rendered_answer": null,
+        "identity": {
+          "status": "FAILED",
+          "repd_ref": "13432",
+          "mapped": false,
+          "longitude": null,
+          "latitude": null,
+          "source": "ACTIVE_REGISTER_CHECK_FAILED"
+        },
+        "engine": {
+          "installed": true,
+          "links_drawn": 0,
+          "failures": [],
+          "project_layer": null
+        },
+        "map": {
+          "zoom": 4.2,
+          "center": {
+            "lng": -3.5,
+            "lat": 54
+          },
+          "canvas": true,
+          "style_loaded": true
+        },
+        "answer_visible": false,
+        "failure_card": true
+      },
+      "outcome": "ENGINE_NOT_CONFIRMED",
+      "errors": [],
+      "failed_requests": [],
+      "finished": "2026-09-07T13:21:31.178Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-maps-20260907T131912121040Z"
+    },
+    {
+      "key": "2472|https://ventusltd.github.io/gridatlas/atlas/?repd_ref=2472&technology=wind_offshore&latitude=53.6815417&longitude=1.4207395&zoom=12",
+      "item": {
+        "ref": "2472",
+        "href": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=2472&technology=wind_offshore&latitude=53.6815417&longitude=1.4207395&zoom=12",
+        "name": "Hornsea 3\nPROJECT RECORD"
+      },
+      "started": "2026-09-07T13:21:31.317Z",
+      "snapshot": {
+        "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=2472&technology=wind_offshore&latitude=53.6815417&longitude=1.4207395&zoom=12",
+        "generation": "202609060259",
+        "nearest_distances": [],
+        "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+        "rendered_answer": "Nearest 400 kV substation: Unnamed substation \u00b7 103.79 km straight \u00b7 ~129.2 km corridor estimate (\u00d71.245, 73% of GB transmission cable circuits within 15% of published length, 59 distinct site pairs). Indicative highway-corridor screening only. Not a connection offer, not a constructability assessment and not a consenting design. Calibrated on cable circuits, which follow the highway network. Overhead line crosses open country and measures 1.13; this factor is not applied to an overhead-line question. (nearest named: Grimsby West Substation \u00b7 104.59 km)\n\nScope: nearest of the 278 mapped substations at 400 kV or above that this search could see; the operator publishes 355 connection points at that cl",
+        "identity": {
+          "status": "RESOLVED",
+          "repd_ref": "2472",
+          "mapped": true,
+          "longitude": 1.42074,
+          "latitude": 53.681542,
+          "source": "OFFICIAL_ACTIVE_REGISTER"
+        },
+        "engine": {
+          "installed": true,
+          "links_drawn": 0,
+          "nearest_km": null,
+          "selection_name": "Deep-linked project",
+          "failures": [],
+          "origin_source": "link-supplied-register-verified",
+          "project_layer": "wind"
+        },
+        "map": {
+          "zoom": 12,
+          "center": {
+            "lng": 1.4207400000000234,
+            "lat": 53.68154199999998
+          },
+          "canvas": true,
+          "style_loaded": true
+        },
+        "answer_visible": true,
+        "failure_card": false
+      },
+      "outcome": "ENGINE_NOT_CONFIRMED",
+      "errors": [],
+      "failed_requests": [],
+      "finished": "2026-09-07T13:22:34.961Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-maps-20260907T131912121040Z"
+    }
+  ],
+  "scope": "Actual REPD MAP-button clicks and engine arrival",
+  "runtime": {
+    "version": "152.0.7977.82",
+    "uid": 1000
+  },
+  "campaign": "285acc8a68e1c8fa20120ae7bd159d7a0eba5247fd3cd61e0b07c0837ddcdd81",
+  "inputs": {
+    "pipelineURL": "https://globalgrid2050.com/uk_renewables_pipeline/202609071221/",
+    "pipeline_sha256": "c9eda8a1c895b38a05d3d823853e7bd497e25c2ef77495d50a85cb46125ad9b8",
+    "atlas_pointer_sha256": "f9261b56d06178046bcdb5169ca7d5f439e3dd480ad887f8da42a66bfcd364d1"
+  },
+  "control": {
+    "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=11386&technology=solar&latitude=53.734542&longitude=-0.2023162&zoom=12",
+    "generation": "202609060259",
+    "nearest_distances": [
+      {
+        "rank": 1,
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2319508,
+          53.7447461
+        ],
+        "engine_km": 2.2577240850579945,
+        "independent_km": 2.2577240850579945,
+        "difference_metres": 0,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 2,
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2317193,
+          53.7470308
+        ],
+        "engine_km": 2.3833485173224673,
+        "independent_km": 2.383348517322467,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 3,
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2312338,
+          53.7474637
+        ],
+        "engine_km": 2.3861875212481483,
+        "independent_km": 2.3861875212481487,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 4,
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2324257,
+          53.7466534
+        ],
+        "engine_km": 2.397408493590362,
+        "independent_km": 2.397408493590362,
+        "difference_metres": 0,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 5,
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2384796,
+          53.7419871
+        ],
+        "engine_km": 2.5212095019059464,
+        "independent_km": 2.521209501905947,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      }
+    ],
+    "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+    "rendered_answer": "Nearest 400 kV substation: Hornsea Offshore Wind Farm Substation \u00b7 9.33 km straight \u00b7 ~11.6 km corridor estimate (\u00d71.245, 73% of GB transmission cable circuits within 15% of published length, 59 distinct site pairs). Indicative highway-corridor screening only. Not a connection offer, not a constructability assessment and not a consenting design. Calibrated on cable circuits, which follow the highway network. Overhead line crosses open country and measures 1.13; this factor is not applied to an overhead-line question.\n\nScope: nearest of the 278 mapped substations at 400 kV or above that this search could see; the operator publishes 355 connection points at that class and 214 of them carry coordinates",
+    "identity": {
+      "status": "RESOLVED",
+      "repd_ref": "11386",
+      "mapped": true,
+      "longitude": -0.202316,
+      "latitude": 53.734542,
+      "source": "OFFICIAL_ACTIVE_REGISTER"
+    },
+    "engine": {
+      "installed": true,
+      "links_drawn": 5,
+      "nearest_km": 2.258,
+      "selection_name": "Deep-linked project",
+      "failures": [],
+      "origin_source": "link-supplied-register-verified",
+      "project_layer": "solar"
+    },
+    "map": {
+      "zoom": 12.059683437761239,
+      "center": {
+        "lng": -0.2023160172458347,
+        "lat": 53.73454199999995
+      },
+      "canvas": true,
+      "style_loaded": false
+    },
+    "answer_visible": true,
+    "failure_card": false,
+    "outcome": "ENGINE_FIRED",
+    "errors": []
+  },
+  "status": "BATCH_COMPLETE",
+  "finished": "2026-09-07T13:22:35.436Z"
+}

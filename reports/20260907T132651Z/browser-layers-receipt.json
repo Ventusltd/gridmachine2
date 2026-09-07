@@ -1,0 +1,323 @@
+{
+  "run": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-layers-20260907T132318237545Z",
+  "started": "2026-09-07T13:24:19.346Z",
+  "lane": "layers",
+  "cases": [
+    {
+      "key": "400",
+      "item": {
+        "id": "400",
+        "label": "400kV [OK]"
+      },
+      "started": "2026-09-07T13:24:43.103Z",
+      "id": "400",
+      "label": "400kV [OK]",
+      "off": {
+        "layers": [
+          {
+            "id": "l-400",
+            "source": "src-400",
+            "visible": false,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          false,
+          false
+        ]
+      },
+      "on": {
+        "layers": [
+          {
+            "id": "l-400",
+            "source": "src-400",
+            "visible": true,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          true,
+          true
+        ]
+      },
+      "outcome": "LAYER_ENABLED_NO_FEATURES_IN_VIEW",
+      "finished": "2026-09-07T13:24:51.785Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-layers-20260907T132318237545Z"
+    },
+    {
+      "key": "275",
+      "item": {
+        "id": "275",
+        "label": "275kV [OK]"
+      },
+      "started": "2026-09-07T13:24:51.839Z",
+      "id": "275",
+      "label": "275kV [OK]",
+      "off": {
+        "layers": [
+          {
+            "id": "l-275",
+            "source": "src-275",
+            "visible": false,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          false,
+          false
+        ]
+      },
+      "on": {
+        "layers": [
+          {
+            "id": "l-275",
+            "source": "src-275",
+            "visible": true,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 5,
+        "checked": [
+          true,
+          true
+        ]
+      },
+      "outcome": "LAYER_RENDERED",
+      "finished": "2026-09-07T13:24:59.478Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-layers-20260907T132318237545Z"
+    },
+    {
+      "key": "220",
+      "item": {
+        "id": "220",
+        "label": "220kV [OK]"
+      },
+      "started": "2026-09-07T13:24:59.536Z",
+      "id": "220",
+      "label": "220kV [OK]",
+      "off": {
+        "layers": [
+          {
+            "id": "l-220",
+            "source": "src-220",
+            "visible": false,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          false,
+          false
+        ]
+      },
+      "on": {
+        "layers": [
+          {
+            "id": "l-220",
+            "source": "src-220",
+            "visible": true,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          true,
+          true
+        ]
+      },
+      "outcome": "LAYER_ENABLED_NO_FEATURES_IN_VIEW",
+      "finished": "2026-09-07T13:25:07.496Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-layers-20260907T132318237545Z"
+    },
+    {
+      "key": "132",
+      "item": {
+        "id": "132",
+        "label": "132kV [OK]"
+      },
+      "started": "2026-09-07T13:25:07.546Z",
+      "id": "132",
+      "label": "132kV [OK]",
+      "off": {
+        "layers": [
+          {
+            "id": "l-132",
+            "source": "src-132",
+            "visible": false,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 0,
+        "checked": [
+          false,
+          false
+        ]
+      },
+      "on": {
+        "layers": [
+          {
+            "id": "l-132",
+            "source": "src-132",
+            "visible": true,
+            "source_loaded": true
+          }
+        ],
+        "rendered_features": 7,
+        "checked": [
+          true,
+          true
+        ]
+      },
+      "outcome": "LAYER_RENDERED",
+      "finished": "2026-09-07T13:25:15.406Z",
+      "evidence": "/mnt/toshiba/GLOBALGRID_WORKER/runs/browser-layers-20260907T132318237545Z"
+    }
+  ],
+  "scope": "Every discovered data-layer-id checkbox, off/on at Harbour Farm viewport; not every geographical viewport",
+  "runtime": {
+    "version": "152.0.7977.82",
+    "uid": 1000
+  },
+  "campaign": "8cd23cf81105829b0d2daa57cca6a0c1d2f0481bbafaaba537f2ea3b4f4c7272",
+  "inputs": {
+    "pipelineURL": "https://globalgrid2050.com/uk_renewables_pipeline/202609071221/",
+    "pipeline_sha256": "c9eda8a1c895b38a05d3d823853e7bd497e25c2ef77495d50a85cb46125ad9b8",
+    "atlas_pointer_sha256": "f9261b56d06178046bcdb5169ca7d5f439e3dd480ad887f8da42a66bfcd364d1"
+  },
+  "control": {
+    "url": "https://ventusltd.github.io/gridatlas/atlas/?repd_ref=11386&technology=solar&latitude=53.734542&longitude=-0.2023162&zoom=12",
+    "generation": "202609060259",
+    "nearest_distances": [
+      {
+        "rank": 1,
+        "name": "Hull Reserve Power 57923",
+        "displayed_distance": "2.26 km",
+        "voltage": "33 kV",
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2319508,
+          53.7447461
+        ],
+        "engine_km": 2.2577240850579945,
+        "independent_km": 2.2577240850579945,
+        "difference_metres": 0,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 2,
+        "name": "Humber Gateway onshore substation",
+        "displayed_distance": "2.38 km",
+        "voltage": "275 kV",
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2317193,
+          53.7470308
+        ],
+        "engine_km": 2.3833485173224673,
+        "independent_km": 2.383348517322467,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 3,
+        "name": "Hedon 275kV Substation",
+        "displayed_distance": "2.39 km",
+        "voltage": "275 kV",
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2312338,
+          53.7474637
+        ],
+        "engine_km": 2.3861875212481483,
+        "independent_km": 2.3861875212481487,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 4,
+        "name": "Westermost Rough OWF onshore substation",
+        "displayed_distance": "2.40 km",
+        "voltage": "275 kV",
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2324257,
+          53.7466534
+        ],
+        "engine_km": 2.397408493590362,
+        "independent_km": 2.397408493590362,
+        "difference_metres": 0,
+        "radius_km": 6378.137
+      },
+      {
+        "rank": 5,
+        "name": "Saltend North Substation",
+        "displayed_distance": "2.52 km",
+        "voltage": "275 kV",
+        "project_coordinate": [
+          -0.2023162,
+          53.734542
+        ],
+        "substation_coordinate": [
+          -0.2384796,
+          53.7419871
+        ],
+        "engine_km": 2.5212095019059464,
+        "independent_km": 2.521209501905947,
+        "difference_metres": 4.440892098500626e-13,
+        "radius_km": 6378.137
+      }
+    ],
+    "distance_scope": "straight-line to app-selected mapped substations; not cable route or connection capacity",
+    "distance_check": "WITHIN_5_METRES",
+    "rendered_answer": "Nearest 400 kV substation: Hornsea Offshore Wind Farm Substation \u00b7 9.33 km straight \u00b7 ~11.6 km corridor estimate (\u00d71.245, 73% of GB transmission cable circuits within 15% of published length, 59 distinct site pairs). Indicative highway-corridor screening only. Not a connection offer, not a constructability assessment and not a consenting design. Calibrated on cable circuits, which follow the highway network. Overhead line crosses open country and measures 1.13; this factor is not applied to an overhead-line question.\n\nScope: nearest of the 278 mapped substations at 400 kV or above that this search could see; the operator publishes 355 connection points at that class and 214 of them carry coordinates",
+    "identity": {
+      "status": "RESOLVED",
+      "repd_ref": "11386",
+      "mapped": true,
+      "longitude": -0.202316,
+      "latitude": 53.734542,
+      "source": "OFFICIAL_ACTIVE_REGISTER"
+    },
+    "engine": {
+      "installed": true,
+      "links_drawn": 5,
+      "selection_count": 5,
+      "arrival_attempts": 1,
+      "nearest_km": 2.258,
+      "selection_name": "Deep-linked project",
+      "failures": [],
+      "origin_source": "link-supplied-register-verified",
+      "project_layer": "solar"
+    },
+    "map": {
+      "zoom": 12.026141498027314,
+      "center": {
+        "lng": -0.20231600772899583,
+        "lat": 53.734542000000005
+      },
+      "canvas": true,
+      "style_loaded": true
+    },
+    "answer_visible": true,
+    "failure_card": false,
+    "outcome": "ENGINE_FIRED",
+    "errors": []
+  },
+  "status": "BATCH_COMPLETE",
+  "finished": "2026-09-07T13:25:15.724Z"
+}

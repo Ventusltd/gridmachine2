@@ -1,0 +1,9 @@
+{
+  "limit_bytes": 100000000000,
+  "low_water_bytes": 80000000000,
+  "accounted_bytes": 3280375808,
+  "updated_epoch": 1788787540.7234616,
+  "scope": "Toshiba worker root plus configured SSD database/snapshot directory; repositories excluded",
+  "rotated_this_job": [],
+  "policy": "oldest completed outputs first; durable state and authoritative test evidence retained"
+}

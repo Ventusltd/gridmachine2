@@ -1,0 +1,2008 @@
+{
+  "generated_utc": "2026-09-07T13:24:14Z",
+  "scope": "catalogued current files in configured repositories; historical functions indexed separately",
+  "catalogued_logical_bytes": 5854054941,
+  "data_logical_bytes": 5429170785,
+  "unique_data_bytes": 2064054946,
+  "data_files": 12859,
+  "processed_this_cycle": 20,
+  "profiled_unique_hashes": 460,
+  "pending_unique_hashes": 2249,
+  "review_or_error_count": 0,
+  "limits": [
+    "Logical bytes include duplicate versions; not Toshiba disk usage",
+    "Path-based roles are hypotheses, not proven architecture",
+    "No arbitrary 21.46 GB total assumed",
+    "Profiles never execute mined code"
+  ],
+  "tree": {
+    "pipelinenews": {
+      "application-and-support": {
+        "files": 1438,
+        "bytes": 27631434,
+        "examples": [
+          ".gitattributes",
+          ".github/DEPLOYMENT_POLICY.md",
+          ".github/workflow-archive/20260830-email-storm/202608291310-atlas-v9-deep-link-successor.yml",
+          ".github/workflow-archive/20260830-email-storm/202608291447-atlas-pointer-deep-link-successor.yml",
+          ".github/workflow-archive/20260830-email-storm/202608291504-atlas-pointer-deep-link-successor.yml",
+          ".github/workflow-archive/20260830-email-storm/202608301205-relax-atlas-link-ledger-counts.yml",
+          ".github/workflow-archive/20260830-email-storm/202608301208-dispatch-pages-gate-repair.yml",
+          ".github/workflow-archive/20260830-email-storm/README.md"
+        ]
+      },
+      "verification": {
+        "files": 163,
+        "bytes": 1424180,
+        "examples": [
+          ".github/workflow-archive/20260830-email-storm/202608301150-repair-pages-historical-source-attestation.yml",
+          ".github/workflow-archive/20260830-email-storm/202608301153-repair-pages-historical-source-attestation-v2.yml",
+          ".github/workflows/202608271457-mobile-ui-comparator.yml",
+          ".github/workflows/202608271600-mobile-ui-comparator.yml",
+          ".github/workflows/202608271620-mobile-ui-comparator.yml",
+          ".github/workflows/202608271631-mobile-ui-comparator.yml",
+          ".github/workflows/202608271638-mobile-ui-comparator.yml",
+          ".github/workflows/202608271656-mobile-ui-comparator.yml"
+        ]
+      },
+      "data": {
+        "files": 2166,
+        "bytes": 1037903677,
+        "examples": [
+          "archive/202608261547-pipelinenews/202608251528-PipelineNews/release.json",
+          "archive/202608261547-pipelinenews/202608251622-PipelineNews/release.json",
+          "archive/202608261547-pipelinenews/202608251636-PipelineNews/release.json",
+          "archive/202608261547-pipelinenews/202608251651-PipelineNews/release.json",
+          "archive/202608261547-pipelinenews/202608251700-pipelinenews/release.json",
+          "archive/202608261547-pipelinenews/202608251701-pipelinenews/release.json",
+          "archive/202608261547-pipelinenews/202608251750-pipelinenews/release.json",
+          "archive/202608261547-pipelinenews/202608251929-pipelinenews/release.json"
+        ]
+      },
+      "packages": {
+        "files": 86,
+        "bytes": 569305,
+        "examples": [
+          "archive/202608261547-pipelinenews/attributionv1/modules/attribution-ledger.mjs",
+          "archive/202608261547-pipelinenews/attributionv1/modules/discrepancy-view.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/capture-recapture.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/credibility.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/discovery-ledger.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/matcher-bridge.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/mention-normalizer.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/query-planner.mjs"
+        ]
+      },
+      "drivers": {
+        "files": 3,
+        "bytes": 16764,
+        "examples": [
+          "archive/202608261547-pipelinenews/attributionv1/modules/register-ingest.mjs",
+          "archive/202608261547-pipelinenews/discoveryv1/modules/search-adapters.mjs",
+          "archive/202608261547-pipelinenews/reports/ATLAS_V8_ENERGY_V6_ADAPTER_AUDIT.md"
+        ]
+      },
+      "engines": {
+        "files": 39,
+        "bytes": 39939,
+        "examples": [
+          "archive/202608261547-pipelinenews/plans/engine-improvements-roadmap.md",
+          "archive/202608261547-pipelinenews/tooling/official-frontier-engine-v4.mjs",
+          "releases/202608311800-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "releases/202608311816-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "releases/202608311858-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "releases/202608312018-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "releases/202608312037-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "releases/202608312056-pipelinenews/data/202608311800-grid-distance.json.sha256"
+        ]
+      }
+    },
+    "gridatlas": {
+      "application-and-support": {
+        "files": 215,
+        "bytes": 3145827,
+        "examples": [
+          ".gitattributes",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608290716-build-verify-publish-atlas-v9.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291237-build-verify-publish-atlas-v9.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291239-build-verify-publish-atlas-v9.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291430-build-verify-publish-atlas-v9.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291742-promote-root-current.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291742-v9-transfer-closure.yml",
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291758-build-v8-product-mirror.yml"
+        ]
+      },
+      "engines": {
+        "files": 24,
+        "bytes": 1099306,
+        "examples": [
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608291818-build-place-postcode-search.yml",
+          "atlas/cartridges/202608301136-place-postcode-search.js",
+          "atlas/cartridges/202609011141-place-global-search-v9-5.js",
+          "atlas/cartridges/202609040337-place-global-search-v9-5.js",
+          "atlas/cartridges/202609041945-place-global-search-v9-5.js",
+          "atlas/modules/202609011950-geodesy.js",
+          "atlas/modules/202609012245-electrical-distance.js",
+          "atlas/parts/202609040045-ventus-corev8engine-deep-link-receiver.js"
+        ]
+      },
+      "verification": {
+        "files": 77,
+        "bytes": 2426992,
+        "examples": [
+          ".github/workflow-archive/202608301321-hostile-amnesia/202608300345-attest-live-pointer-lineage.yml",
+          ".github/workflows/202608312212-cartridge-proof.yml",
+          "atlas/codex/202609020010/proof.mjs",
+          "atman/202608292126-layer-performance-comparator.mjs",
+          "atman/202608292311-render-ready-comparator.mjs",
+          "governance/202609011900-acid-test-brief.md",
+          "machine-learning/proofs/202608292126-local-map-ready-proof.json",
+          "machine-learning/proofs/202608292126-public-map-ready-proof.json"
+        ]
+      },
+      "data": {
+        "files": 308,
+        "bytes": 47806313,
+        "examples": [
+          "202608310050-gridatlas-next-version-builders/campaign.json",
+          "202608310050-gridatlas-next-version-builders/inputs/202608310015-attached-samples-lock.json",
+          "atlas/codex/202609020010/route-manifest.json",
+          "atlas/current.json",
+          "atlas/manifests/202608301522-composition.json",
+          "atlas/manifests/202608301624-composition.json",
+          "atlas/manifests/202608301825-composition.json",
+          "atlas/manifests/202608311910-composition.json"
+        ]
+      },
+      "packages": {
+        "files": 164,
+        "bytes": 39908177,
+        "examples": [
+          "atlas/cartridges/202608301825-streaming-parquet-bridge-v9-5.js",
+          "atlas/cartridges/202608311910-neon-substation-links-v9-6.js",
+          "atlas/cartridges/202609012045-sld-sandbox-v9-8.js",
+          "atlas/cartridges/202609012045-substation-intelligence-v9-63.js",
+          "atlas/cartridges/202609012110-sld-sandbox-v9-8.js",
+          "atlas/cartridges/202609012130-sld-sandbox-v9-8.js",
+          "atlas/cartridges/202609012141-sld-sandbox-v9-8.js",
+          "atlas/cartridges/202609012155-sld-sandbox-v9-8.js"
+        ]
+      },
+      "drivers": {
+        "files": 8,
+        "bytes": 45367,
+        "examples": [
+          "atlas/releases/202608291758-atlas-v9/v9-parquet-fetch-bridge.js",
+          "atlas/releases/202608291818-atlas-v9/v9-parquet-fetch-bridge.js",
+          "atlas/releases/202608292126-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "atlas/releases/202608292126-atlas-v9/202608292126-pre-snapped-config-adapter.js",
+          "atlas/releases/202608292311-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "atlas/releases/202608292311-atlas-v9/202608292126-pre-snapped-config-adapter.js",
+          "atlas/releases/202608300453-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "atlas/releases/202608300453-atlas-v9/202608292126-pre-snapped-config-adapter.js"
+        ]
+      }
+    },
+    "ventus-grid-engine": {
+      "application-and-support": {
+        "files": 42,
+        "bytes": 417034,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/deeplink-receiver-audit.yml",
+          ".github/workflows/genome.yml",
+          ".github/workflows/verify.yml",
+          ".gitignore",
+          "LICENSE",
+          "NOTICE",
+          "README.md"
+        ]
+      },
+      "data": {
+        "files": 13,
+        "bytes": 132652,
+        "examples": [
+          "deeplink/receivers.json",
+          "genome/engine-graph.json",
+          "package.json",
+          "sources/deeplink-extracts/receiver/current.json",
+          "sources/deeplink-provenance.json",
+          "sources/provenance.json",
+          "sources/v9-maths-provenance.json",
+          "spider/data/contents/edges.json"
+        ]
+      },
+      "engines": {
+        "files": 25,
+        "bytes": 198247,
+        "examples": [
+          "engine/compute-observer.js",
+          "engine/connection-capacity.js",
+          "engine/corridor-estimate.js",
+          "engine/diversified-demand.js",
+          "engine/electrical-distance.js",
+          "engine/electrification-demand.js",
+          "engine/firm-capacity.js",
+          "engine/geo-area.js"
+        ]
+      },
+      "verification": {
+        "files": 20,
+        "bytes": 175427,
+        "examples": [
+          "proofs/compute-observer.proof.mjs",
+          "proofs/connection-capacity.proof.mjs",
+          "proofs/corridor-estimate.proof.mjs",
+          "proofs/deeplink-receiver.proof.mjs",
+          "proofs/deeplink.proof.mjs",
+          "proofs/diversified-demand.proof.mjs",
+          "proofs/electrical-distance.proof.mjs",
+          "proofs/electrification-demand.proof.mjs"
+        ]
+      }
+    },
+    "cvaa": {
+      "application-and-support": {
+        "files": 53,
+        "bytes": 228447,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/202608301446-inoculate.yml",
+          "202608301321-gridatlas-amnesia-vaccine.txt",
+          "202608301431-hardening-cvaa.md",
+          "202608301448-upload-order.txt",
+          "README.md",
+          "consumer-workflow-template.yml",
+          "inoculate.mjs"
+        ]
+      },
+      "verification": {
+        "files": 4,
+        "bytes": 26098,
+        "examples": [
+          ".github/workflows/202608301447-selftest.yml",
+          "tools/runtime-endpoints.test.mjs",
+          "tools/selftest.mjs",
+          "vaccines/202608301706-attestation-freshness.md"
+        ]
+      },
+      "data": {
+        "files": 4,
+        "bytes": 194001,
+        "examples": [
+          "cvaa.json",
+          "studies/202608301805-labels-model.json",
+          "studies/202609042153-fleet/202609042153-cvaa.json",
+          "studies/202609042153-fleet/202609042153-fleet.json"
+        ]
+      }
+    },
+    "spiders": {
+      "application-and-support": {
+        "files": 118,
+        "bytes": 792942,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/20260904-estate-survey.yml",
+          ".github/workflows/20260904-llama-advisory.yml",
+          ".github/workflows/20260905-build-context.yml",
+          ".github/workflows/elements-topology.yml",
+          ".github/workflows/estate-audit.yml",
+          ".github/workflows/genome.yml",
+          ".github/workflows/spider_maya_v1_scan.yml"
+        ]
+      },
+      "verification": {
+        "files": 13,
+        "bytes": 71832,
+        "examples": [
+          ".github/workflows/20260904-60x-program-proof.yml",
+          "codex/build-plan/estate-audit.test.py",
+          "codex/build-plan/federation.test.mjs",
+          "codex/reload/plan-tracker/test_campaign.py",
+          "codex/reload/plan-tracker/test_roadmap.py",
+          "codex/reload/plan-tracker/test_validate.py",
+          "codex/reload/test_reload.py",
+          "species/genome-spider/genome.proof.mjs"
+        ]
+      },
+      "data": {
+        "files": 49,
+        "bytes": 6184473,
+        "examples": [
+          "codex/build-plan/CI-TRACKER.json",
+          "codex/build-plan/CURRENT.json",
+          "codex/build-plan/atlas-candidates.json",
+          "codex/build-plan/backlog.json",
+          "codex/build-plan/campaigns/20260906-internal-review-96.json",
+          "codex/build-plan/data/edges.json",
+          "codex/build-plan/data/evidence.json",
+          "codex/build-plan/data/manifest.json"
+        ]
+      },
+      "packages": {
+        "files": 1,
+        "bytes": 6178,
+        "examples": [
+          "codex/build-plan/EDUCATION-CARTRIDGES.md"
+        ]
+      }
+    },
+    "cable-trench-or-drill": {
+      "application-and-support": {
+        "files": 27,
+        "bytes": 290793,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/verify-derived.yml",
+          ".github/workflows/verify-original.yml",
+          ".github/workflows/verify-route-constraints.yml",
+          "DEVELOPMENT-PLAN.md",
+          "README.md",
+          "releases/202609051921/solar-bess-topology-v7/cable-geometry-visualiser/calculations.js",
+          "releases/202609051921/solar-bess-topology-v7/cable-geometry-visualiser/data.js"
+        ]
+      },
+      "verification": {
+        "files": 6,
+        "bytes": 24194,
+        "examples": [
+          "derived-latest.json",
+          "latest.json",
+          "tools/render-readiness.test.mjs",
+          "tools/route-constraints.test.mjs",
+          "tools/test_verify.py",
+          "tools/test_verify_derived.py"
+        ]
+      },
+      "data": {
+        "files": 3,
+        "bytes": 9448,
+        "examples": [
+          "releases/202609051921/manifest.json",
+          "releases/202609052001/manifest.json",
+          "src/route-constraints/engine-pin.json"
+        ]
+      }
+    },
+    "companies": {
+      "application-and-support": {
+        "files": 55,
+        "bytes": 676706,
+        "examples": [
+          ".gitattributes",
+          ".github/workflow-history/202608271507-bounded-companies-house-candidate.yml",
+          ".github/workflow-history/202608271547-bounded-companies-house-candidate.yml",
+          ".github/workflow-history/202608271634-normalise-companies-candidate.yml",
+          ".github/workflow-history/202608272016-bounded-companies-house-candidate.yml",
+          ".github/workflow-history/202608272035-bounded-companies-house-candidate.yml",
+          ".github/workflow-history/202608272120-bounded-companies-house-candidate.yml",
+          ".github/workflow-history/202608272155-bounded-companies-house-candidate.yml"
+        ]
+      },
+      "data": {
+        "files": 12,
+        "bytes": 90314,
+        "examples": [
+          "contracts/202608281112-compact-parquet-companies.json",
+          "contracts/202608281337-compact-parquet-companies.json",
+          "contracts/202608281846-federated-company-repd-relationship-contract-v1.json",
+          "manifests/202608271507-bounded-companies-house-candidate.json",
+          "manifests/202608271547-bounded-companies-house-candidate.json",
+          "manifests/202608271634-companies-candidate-semantics.json",
+          "manifests/202608272016-bounded-companies-house-candidate.json",
+          "manifests/202608272035-bounded-companies-house-candidate.json"
+        ]
+      },
+      "verification": {
+        "files": 9,
+        "bytes": 185887,
+        "examples": [
+          "tests/test_202608271507_bounded_companies_house.py",
+          "tests/test_202608271547_document_ceiling.py",
+          "tests/test_202608271634_candidate_semantics.py",
+          "tests/test_202608272016_document_ceiling.py",
+          "tests/test_202608272035_company_identity_and_grains.py",
+          "tests/test_202608272120_company_identity_and_grains.py",
+          "tests/test_202608272155_sharded_cartridges.py",
+          "tests/test_202608281112_compact_parquet_companies.py"
+        ]
+      }
+    },
+    "data-centres-gb": {
+      "application-and-support": {
+        "files": 19,
+        "bytes": 167220,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/202608271727-data-centres-intelligence-candidate.yml",
+          ".github/workflows/202608281053-osm-data-centres-candidate.yml",
+          ".github/workflows/202608281626-osm-data-centres-candidate.yml",
+          ".github/workflows/202608281702-osm-data-centres-candidate.yml",
+          ".github/workflows/ci.yml",
+          "LICENSE",
+          "README.md"
+        ]
+      },
+      "data": {
+        "files": 10,
+        "bytes": 37062,
+        "examples": [
+          "contracts/202608271727-data-centres-intelligence.json",
+          "contracts/202608281053-osm-data-centres.json",
+          "contracts/202608281626-osm-overpass-retry-privacy.json",
+          "contracts/202608281702-osm-overpass-indexed.json",
+          "contracts/202608281944-data-centre-company-federation-v1.json",
+          "data/source-fixtures/202608271727-repository-context.json",
+          "data/source-fixtures/202608281053-overpass-fixture.json",
+          "evidence/202608281053-bbc-data-centres-news-link.json"
+        ]
+      },
+      "verification": {
+        "files": 4,
+        "bytes": 27295,
+        "examples": [
+          "tests/test_202608271727_data_centres_intelligence.py",
+          "tests/test_202608281053_osm_data_centres.py",
+          "tests/test_202608281626_osm_overpass_retry.py",
+          "tests/test_202608281702_osm_overpass_indexed.py"
+        ]
+      }
+    },
+    "data-federation-map-for-globalgrid2050-all-repos": {
+      "application-and-support": {
+        "files": 90,
+        "bytes": 781153,
+        "examples": [
+          ".gitattributes",
+          ".github/scripts/spider_patch_po.py",
+          ".github/workflows/archive_spider_version.yml",
+          ".github/workflows/gridbot_federation_map_weekly.yml",
+          ".github/workflows/po3_split_gate.yml",
+          ".github/workflows/po3b_focus_card_apply.yml",
+          ".github/workflows/publish_spider_temp_sandbox.yml",
+          ".github/workflows/spider_full_po_branch_build.yml"
+        ]
+      },
+      "packages": {
+        "files": 4,
+        "bytes": 27781,
+        "examples": [
+          ".github/workflows/gridbot_declared_cartridges.yml",
+          "build_ladder_purchase_orders/2026-07-01-2200-po-1-declared-only-per-repo-cartridges.md",
+          "live_sandbox/federation_control_ledger/cartridge.css",
+          "scripts/build_declared_cartridges.py"
+        ]
+      },
+      "engines": {
+        "files": 1,
+        "bytes": 2758,
+        "examples": [
+          "build_ladder_purchase_orders/2026-07-01-2130-ui-po-the-spider-engine-sandbox-and-live-promotion.md"
+        ]
+      },
+      "data": {
+        "files": 46,
+        "bytes": 146526,
+        "examples": [
+          "config/status_rules.json",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__Podcast-transcripts/edges.parquet",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__Podcast-transcripts/manifest.json",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__Solar-PV-Hybrid-and-off-grid/edges.parquet",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__Solar-PV-Hybrid-and-off-grid/manifest.json",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__data-federation-map-for-globalgrid2050-all-repos/edges.parquet",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__data-federation-map-for-globalgrid2050-all-repos/manifest.json",
+          "data/federation_map/cartridges/provenance=declared/repo=Ventusltd__data-gb-electricity/edges.parquet"
+        ]
+      },
+      "verification": {
+        "files": 11,
+        "bytes": 62634,
+        "examples": [
+          "dashboard/sandbox/spider_full_po_test.html",
+          "reports/FEDERATION_CARTRIDGES_LATEST.md",
+          "reports/FEDERATION_MAP_LATEST.md",
+          "reports/FEDERATION_PUBLISH_LATEST.md",
+          "reports/PO3_SPLIT_GATE_LATEST.md",
+          "reports/SPIDER_MAYA_LATEST.md",
+          "reports/json/FEDERATION_CARTRIDGES_LATEST.json",
+          "reports/json/FEDERATION_MAP_LATEST.json"
+        ]
+      }
+    },
+    "data-gb-electricity": {
+      "application-and-support": {
+        "files": 19,
+        "bytes": 107637,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/backfill_history.yml",
+          ".github/workflows/monthly_update.yml",
+          ".github/workflows/refresh_price_decade_rollup.yml",
+          ".gitignore",
+          "BOUNDED_MONTHLY_UPDATES.md",
+          "CHANGELOG.md",
+          "DATA_SOURCES.md"
+        ]
+      },
+      "verification": {
+        "files": 7,
+        "bytes": 59926,
+        "examples": [
+          "MONTHLY_UPDATER_TEST_PLAN.md",
+          "pipelines/fetch_latest_month.py",
+          "reports/bounded_growth_gate_latest.json",
+          "reports/fetch_latest_month_latest.json",
+          "reports/latest_parquet_audit.json",
+          "tests/__init__.py",
+          "tests/test_bounded_monthly_update.py"
+        ]
+      },
+      "data": {
+        "files": 465,
+        "bytes": 98919195,
+        "examples": [
+          "derived/price-decade-rollup.json",
+          "generation/dataset=fuelhh/year=2015/month=12/data_0.parquet",
+          "generation/dataset=fuelhh/year=2015/month=12/data_1.parquet",
+          "generation/dataset=fuelhh/year=2015/month=12/data_2.parquet",
+          "generation/dataset=fuelhh/year=2016/month=1/data_0.parquet",
+          "generation/dataset=fuelhh/year=2016/month=1/data_1.parquet",
+          "generation/dataset=fuelhh/year=2016/month=1/data_2.parquet",
+          "generation/dataset=fuelhh/year=2016/month=1/data_3.parquet"
+        ]
+      },
+      "drivers": {
+        "files": 1,
+        "bytes": 20841,
+        "examples": [
+          "pipelines/fetch_elexon_api_to_parquet_hardened.py"
+        ]
+      }
+    },
+    "data-grid-gb": {
+      "application-and-support": {
+        "files": 17,
+        "bytes": 119176,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/refresh_network_products.yml",
+          ".gitignore",
+          "README.md",
+          "chatgpt/.gitignore",
+          "chatgpt/PRODUCT_CONTRACT.md",
+          "chatgpt/README.md",
+          "chatgpt/derived/etys-2025.normalized.json.sha256"
+        ]
+      },
+      "data": {
+        "files": 7,
+        "bytes": 22264323,
+        "examples": [
+          "chatgpt/derived/etys-2025.normalized.json",
+          "chatgpt/sources.json",
+          "derived/connection-points.v2.json",
+          "derived/connection-points.v3.json",
+          "derived/gb-transmission-network.v1.json",
+          "sources/routing-sources-manifest.json",
+          "sources/sources-manifest.json"
+        ]
+      },
+      "drivers": {
+        "files": 2,
+        "bytes": 16628,
+        "examples": [
+          "chatgpt/ingest_etys.py",
+          "pipelines/fetch_sources.py"
+        ]
+      },
+      "verification": {
+        "files": 1,
+        "bytes": 1997,
+        "examples": [
+          "chatgpt/tests/test_contract.py"
+        ]
+      }
+    },
+    "data-gridatlas": {
+      "application-and-support": {
+        "files": 32,
+        "bytes": 401585,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/202608290904-bootstrap-verify-data-gridatlas.yml",
+          ".github/workflows/202608291015-build-v8-transplant-candidate.yml",
+          ".github/workflows/202608291237-publish-live-data-gridatlas.yml",
+          ".github/workflows/202608291239-verify-live-pointer.yml",
+          ".github/workflows/202608291410-publish-repd-routing.yml",
+          ".github/workflows/202608291507-contract-guard.yml",
+          ".github/workflows/202608291507-current-integrity.yml"
+        ]
+      },
+      "data": {
+        "files": 100,
+        "bytes": 99646665,
+        "examples": [
+          "202608291237-data-gridatlas/browser-layer-registry.json",
+          "202608291237-data-gridatlas/contracts/202608290904-v8-quarantine.json",
+          "202608291237-data-gridatlas/contracts/202608291015-v8-layer-config.json",
+          "202608291237-data-gridatlas/contracts/202608291015-v8-runtime-dependencies.json",
+          "202608291237-data-gridatlas/contracts/202608291015-v8-transplant-parquet.json",
+          "202608291237-data-gridatlas/contracts/202608291015-v8-transplant-plan.json",
+          "202608291237-data-gridatlas/data/browser-layer-registry.json",
+          "202608291237-data-gridatlas/data/derived/grid_132kv_snapped.parquet"
+        ]
+      },
+      "verification": {
+        "files": 1,
+        "bytes": 758,
+        "examples": [
+          "202608291237-data-gridatlas/proof/full-candidate-verification.json"
+        ]
+      }
+    },
+    "gb-electricity-ui": {
+      "application-and-support": {
+        "files": 15,
+        "bytes": 58458,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/pages.yml",
+          ".nojekyll",
+          "README.md",
+          "UI_CHARTS_MIGRATION_SCOPE.md",
+          "assets/app.css",
+          "assets/blank-charts.js",
+          "docs/CHARTS_UI_SCOPE_AUDIT_COPY_OLD_MAKE_NEW_PARQUETS.md"
+        ]
+      }
+    },
+    "globalgrid2050": {
+      "application-and-support": {
+        "files": 3044,
+        "bytes": 39198568,
+        "examples": [
+          ".gitattributes",
+          ".github/scripts/size_guard.sh",
+          ".github/workflows/000_freeze_all_workflows_to_manual.yml",
+          ".github/workflows/202608300232-sync-promoted-gridatlas-v9.yml",
+          ".github/workflows/202608300310-sync-current-gridatlas-v9.yml",
+          ".github/workflows/202608301102-repair-atlas-v9-catalogue-sync.yml",
+          ".github/workflows/202608301102-repair-gridatlas-homepage-anchor.yml",
+          ".github/workflows/202608301110-repair-gridatlas-homepage-anchor-v2.yml"
+        ]
+      },
+      "packages": {
+        "files": 55,
+        "bytes": 191661,
+        "examples": [
+          ".github/workflows/202608301159-repair-gridatlas-homepage-and-cartridge.yml",
+          ".github/workflows/open-energy-cartridge.yml",
+          "cartridges/202609052136-terminal-progress/LICENSE.progressbar2.txt",
+          "cartridges/202609052136-terminal-progress/progress.css",
+          "cartridges/202609052136-terminal-progress/progress.js",
+          "cartridges/202609052143-open-energy/README.md",
+          "cartridges/202609052143-open-energy/energy.css",
+          "cartridges/202609052143-open-energy/energy.mjs"
+        ]
+      },
+      "engines": {
+        "files": 63,
+        "bytes": 740940,
+        "examples": [
+          ".github/workflows/add-v7-gis-sld-large-asset-markers-and-search.yml",
+          ".github/workflows/v5-engineering-clarity-upgrade.yml",
+          "employers_requirments_large_scale_solar/sections/22_substation_cable_termination_and_interface_engineering/index.md",
+          "employers_requirments_large_scale_solar/sections/24_engineering_review/index.md",
+          "grid_engine/202609060148-electrification-workbench/index.html",
+          "grid_engine/202609060205-firm-capacity/index.html",
+          "grid_engine/202609060211-diversity/index.html",
+          "grid_engine/202609060212-connection-cap/index.html"
+        ]
+      },
+      "verification": {
+        "files": 8273,
+        "bytes": 786481683,
+        "examples": [
+          ".github/workflows/auto_test_generation_sources_2026_v6.yml",
+          ".github/workflows/v6-gis-sld-validation-test.yml",
+          "cartridges/202609052143-open-energy/model.test.mjs",
+          "cartridges/202609052150-nasa-ice/model.test.mjs",
+          "cartridges/202609052155-solar-radiation/model.test.mjs",
+          "cartridges/202609052156-rc-rl/model.test.mjs",
+          "cartridges/202609052157-solar-scenario/model.test.mjs",
+          "cartridges/202609052200-solar-periods/model.test.mjs"
+        ]
+      },
+      "drivers": {
+        "files": 142,
+        "bytes": 448880,
+        "examples": [
+          ".github/workflows/fetch_elizabeth_line.yml",
+          ".github/workflows/fetch_eurostar.yml",
+          ".github/workflows/fetch_global_ports.yml",
+          ".github/workflows/fetch_heavy_emitters_uk.yml",
+          ".github/workflows/fetch_motorway_services.yml",
+          ".github/workflows/fetch_naei_point_sources.yml",
+          ".github/workflows/fetch_stadiums.yml",
+          ".github/workflows/fetch_subsea_data_cables.yml"
+        ]
+      },
+      "data": {
+        "files": 2941,
+        "bytes": 3130740794,
+        "examples": [
+          "airports.geojson",
+          "assets/catalog.json",
+          "cable_selection/data.json",
+          "cartridges/202609052136-terminal-progress/provenance.json",
+          "cartridges/202609052143-open-energy/source.json",
+          "cartridges/202609052150-nasa-ice/source.json",
+          "cartridges/202609052155-solar-radiation/source.json",
+          "cartridges/202609052157-solar-scenario/source.json"
+        ]
+      }
+    },
+    "grid-distance-maths": {
+      "application-and-support": {
+        "files": 5,
+        "bytes": 29813,
+        "examples": [
+          ".gitattributes",
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "docs/EARTH-MODEL.md"
+        ]
+      },
+      "engines": {
+        "files": 2,
+        "bytes": 34641,
+        "examples": [
+          "src/geodesy.mjs",
+          "src/geodesy.py"
+        ]
+      },
+      "verification": {
+        "files": 4,
+        "bytes": 32248,
+        "examples": [
+          "test/parity_driver.mjs",
+          "test/verify.mjs",
+          "test/verify_nearest.mjs",
+          "test/verify_parity.py"
+        ]
+      }
+    },
+    "layout-tool": {
+      "application-and-support": {
+        "files": 18,
+        "bytes": 190151,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/verify-derived.yml",
+          ".github/workflows/verify-original.yml",
+          "README.md",
+          "releases/202609051858/solar-bess-topology-v7/cable-geometry-visualiser/calculations.js",
+          "releases/202609051858/solar-bess-topology-v7/cable-geometry-visualiser/data.js",
+          "releases/202609051858/solar-bess-topology-v7/cable-geometry-visualiser/export.js",
+          "releases/202609051858/solar-bess-topology-v7/cable-geometry-visualiser/index.html"
+        ]
+      },
+      "verification": {
+        "files": 4,
+        "bytes": 10311,
+        "examples": [
+          "derived-latest.json",
+          "latest.json",
+          "tools/test_verify.py",
+          "tools/test_verify_derived.py"
+        ]
+      },
+      "data": {
+        "files": 2,
+        "bytes": 11298,
+        "examples": [
+          "releases/202609051858/manifest.json",
+          "releases/202609051955/manifest.json"
+        ]
+      },
+      "packages": {
+        "files": 16,
+        "bytes": 96991,
+        "examples": [
+          "releases/202609051858/solar-bess-topology-v7/dc-ac-lv-topology-review/module-layout-v5.css",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/gis-sld-v5-config.js",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/gis-sld-v5-helpers.js",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/gis-sld-v5.css",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/index.html",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/module-layout-v5.css",
+          "releases/202609051858/solar-bess-topology-v7/module-layout/module-layout-v5.js",
+          "releases/202609051955/solar-bess-topology-v7/module-layout/draw-readiness.js"
+        ]
+      }
+    },
+    "teleprinter": {
+      "application-and-support": {
+        "files": 8,
+        "bytes": 47503,
+        "examples": [
+          ".gitignore",
+          "AGENTS.md",
+          "README.md",
+          "demo.html",
+          "index.js",
+          "pdf.js",
+          "source.js",
+          "teleprinter.js"
+        ]
+      },
+      "drivers": {
+        "files": 52,
+        "bytes": 840832,
+        "examples": [
+          "drivers/codex/.gitattributes",
+          "drivers/codex/.gitignore",
+          "drivers/codex/CLAUDE-EVIDENCE-REVIEW.md",
+          "drivers/codex/DESIGN-FREEZE-PUBLISH.md",
+          "drivers/codex/DESIGN-FREEZE.md",
+          "drivers/codex/IPHONE-SOURCE-EVIDENCE.md",
+          "drivers/codex/NATIVE-CAPTURE-EVIDENCE.md",
+          "drivers/codex/OFFLINE-RUNNERS.md"
+        ]
+      },
+      "data": {
+        "files": 26,
+        "bytes": 1024923,
+        "examples": [
+          "drivers/codex/IPHONE-SOURCE-EVIDENCE.json",
+          "drivers/codex/NATIVE-CAPTURE-EVIDENCE.json",
+          "drivers/codex/app-outcomes.json",
+          "drivers/codex/cartridges.json",
+          "drivers/codex/chrome-observations.json",
+          "drivers/codex/external-evidence.json",
+          "drivers/codex/fifty-prints-summary-202609051531.json",
+          "drivers/codex/fifty-prints-summary-202609051608.json"
+        ]
+      },
+      "verification": {
+        "files": 21,
+        "bytes": 127010,
+        "examples": [
+          "drivers/codex/PRINT-TEST-202609051531.md",
+          "drivers/codex/PRINT-TEST-202609051608.md",
+          "drivers/codex/PRINT-TEST-202609051623.md",
+          "drivers/codex/PRINT-TEST-202609051906.md",
+          "drivers/codex/PRINT-TEST-202609052015.md",
+          "drivers/codex/capture-geometry.test.mjs",
+          "drivers/codex/design-freeze-publish.test.mjs",
+          "drivers/codex/design-freeze.test.mjs"
+        ]
+      }
+    },
+    "testcode": {
+      "application-and-support": {
+        "files": 3606,
+        "bytes": 115122335,
+        "examples": [
+          ".gitattributes",
+          ".github/workflows/composition-guard.yml",
+          ".github/workflows/controls-layout.yml",
+          ".github/workflows/map-pdf.yml",
+          ".github/workflows/measurement-clearance.yml",
+          ".github/workflows/measurement-readouts.yml",
+          ".github/workflows/offshore-route.yml",
+          ".github/workflows/poly-zone.yml"
+        ]
+      },
+      "packages": {
+        "files": 283,
+        "bytes": 34966476,
+        "examples": [
+          ".github/workflows/codex-cartridges.yml",
+          "sandbox/202609051152/atlas/cartridges/202609041945-streaming-parquet-bridge-v9-5.js",
+          "sandbox/202609051152/atlas/cartridges/202609050354-sld-sandbox-v9-8.js",
+          "sandbox/202609051152/atlas/cartridges/202609051152-substation-intelligence.js",
+          "sandbox/202609051214/atlas/cartridges/202609041945-streaming-parquet-bridge-v9-5.js",
+          "sandbox/202609051214/atlas/cartridges/202609051214-sld-sandbox.js",
+          "sandbox/202609051214/atlas/cartridges/202609051214-substation-intelligence.js",
+          "sandbox/202609051214/atlas/cartridges/202609051214-uk-gazetteer-flyto.js"
+        ]
+      },
+      "engines": {
+        "files": 4,
+        "bytes": 44798,
+        "examples": [
+          ".github/workflows/polygon-distance.yml",
+          "sandbox/202609051152/atlas/cartridges/202609041945-place-global-search-v9-5.js",
+          "sandbox/reports/202609060529-distance-and-browser-review.md",
+          "sandbox/tools/polygon-distance.browser.cjs"
+        ]
+      },
+      "verification": {
+        "files": 55,
+        "bytes": 140684,
+        "examples": [
+          ".github/workflows/testcode.yml",
+          "sandbox/202609051152/pipeline/styles/testcode.css",
+          "sandbox/202609051214/pipeline/styles/testcode.css",
+          "sandbox/202609051300/pipeline/styles/testcode.css",
+          "sandbox/202609051344/pipeline/styles/testcode.css",
+          "sandbox/202609051419/pipeline/styles/testcode.css",
+          "sandbox/202609051441/pipeline/styles/testcode.css",
+          "sandbox/202609051457/pipeline/styles/testcode.css"
+        ]
+      },
+      "drivers": {
+        "files": 39,
+        "bytes": 70760,
+        "examples": [
+          "drivers/link-targets.mjs",
+          "drivers/menu-map.mjs",
+          "drivers/repd-rows.mjs",
+          "sandbox/202609051152/pipeline/scripts/news/adapters/committed-json-v9-7.mjs",
+          "sandbox/202609051214/pipeline/scripts/news/adapters/committed-json-v9-7.mjs",
+          "sandbox/202609051300/pipeline/scripts/news/adapters/committed-json-v9-7.mjs",
+          "sandbox/202609051344/pipeline/scripts/news/adapters/committed-json-v9-7.mjs",
+          "sandbox/202609051419/pipeline/scripts/news/adapters/committed-json-v9-7.mjs"
+        ]
+      },
+      "data": {
+        "files": 3079,
+        "bytes": 348870069,
+        "examples": [
+          "engines.json",
+          "sandbox/202609051152/PUBLISHED.json",
+          "sandbox/202609051152/atlas/current.json",
+          "sandbox/202609051152/atlas/parts.json",
+          "sandbox/202609051152/evidence-live/all-records.csv",
+          "sandbox/202609051152/evidence-live/browser-results.json",
+          "sandbox/202609051152/evidence/all-records.csv",
+          "sandbox/202609051152/evidence/arrival.json"
+        ]
+      }
+    }
+  },
+  "distillation_candidates": [
+    {
+      "candidate": "drivers",
+      "purpose": "PipelineNews data ingestion and API boundary adapters",
+      "evidence": [
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/modules/register-ingest.mjs",
+          "sha256": "966d718ee9fa95e4b92cfb8bb1eb9a930af9ec169f8de4808bd8290212d9245a"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/search-adapters.mjs",
+          "sha256": "3993ffb5a579c20a84cd19e6132e879d8f054b0893d5ac1769fb58e3f02f58f0"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/reports/ATLAS_V8_ENERGY_V6_ADAPTER_AUDIT.md",
+          "sha256": "cbbab8316841af0626c93855a30ff24087584c6e894fa9d733c11f8a8402b91e"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608291758-atlas-v9/v9-parquet-fetch-bridge.js",
+          "sha256": "9afe44ade8f7682ea56eb18046a3ec7516ea676158a2bd565158d096e81effc0"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608291818-atlas-v9/v9-parquet-fetch-bridge.js",
+          "sha256": "9afe44ade8f7682ea56eb18046a3ec7516ea676158a2bd565158d096e81effc0"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608292126-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "sha256": "88bd3265584f1f2e26fed253a00586f04c8eca4b866eb864c1b99ff69dcfc1f1"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608292126-atlas-v9/202608292126-pre-snapped-config-adapter.js",
+          "sha256": "e5de4131cefe26415afe88cd644099fbe2d673be23a04faab63d3e60ae6fd50c"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608292311-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "sha256": "88bd3265584f1f2e26fed253a00586f04c8eca4b866eb864c1b99ff69dcfc1f1"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608292311-atlas-v9/202608292126-pre-snapped-config-adapter.js",
+          "sha256": "e5de4131cefe26415afe88cd644099fbe2d673be23a04faab63d3e60ae6fd50c"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608300453-atlas-v9/202608292126-map-ready-fetch-bridge.js",
+          "sha256": "88bd3265584f1f2e26fed253a00586f04c8eca4b866eb864c1b99ff69dcfc1f1"
+        },
+        {
+          "repository": "gridatlas",
+          "path": "atlas/releases/202608300453-atlas-v9/202608292126-pre-snapped-config-adapter.js",
+          "sha256": "e5de4131cefe26415afe88cd644099fbe2d673be23a04faab63d3e60ae6fd50c"
+        },
+        {
+          "repository": "data-gb-electricity",
+          "path": "pipelines/fetch_elexon_api_to_parquet_hardened.py",
+          "sha256": "2e292f7d17017d95e0e4d2f0da1dc7f6c9e5957a2c7c5e5240b049ce9f351359"
+        },
+        {
+          "repository": "data-grid-gb",
+          "path": "chatgpt/ingest_etys.py",
+          "sha256": "f655e7d61bb89f58b79e4bd025f9167f07f3f13b35803a17349c79e6ad79e120"
+        },
+        {
+          "repository": "data-grid-gb",
+          "path": "pipelines/fetch_sources.py",
+          "sha256": "038db70ade9273212271c4bd7a8bf5056132b90dfa5944d8ed2516fa7e35ca3d"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_elizabeth_line.yml",
+          "sha256": "1240612561f95039dec1890ea3fa2b5a3e53b96d5b7271d96f116e91465cb6a6"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_eurostar.yml",
+          "sha256": "ddfad6012013d6f55726f50cf87f8ad89e7566afd472da37726c96f5f3ffa879"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_global_ports.yml",
+          "sha256": "59a9175fd5529b519ad3f4a60148cbaceee829e4e9cb55dbbaed6b921b6b482a"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_heavy_emitters_uk.yml",
+          "sha256": "bc974598f15b607adaa889c63beae7e66515b63fcb23024e1c9b3750d02ce363"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_motorway_services.yml",
+          "sha256": "7d56f227c936298c0fd0c2f5a1b5c0e31c2e973fb5935d0a2bdfee58dd895cc2"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_naei_point_sources.yml",
+          "sha256": "dae4e57a1f255687802018c56e12a58b839798fd1b2d34da21076b5030de2749"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_stadiums.yml",
+          "sha256": "3efc994e50f229880ac050be783ed3defc874b591b78274d3539cec6d5c334ed"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_subsea_data_cables.yml",
+          "sha256": "0954fd1cd26a5b04f37851f6782d78e7f69bb08f8dd63249171c0ad9bf2736a1"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices.yml",
+          "sha256": "ee341f3f1492d5c42fedf0ede490dcf487f67b7e4f3e9f7adbe74d371fd8ff50"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices_v2.yml",
+          "sha256": "32dcd357ba89dd33ca1852314564bc64ff1947ec738747d707d22dad2185a200"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices_v3.yml",
+          "sha256": "38447e8edcf3057252b2a397c5229f0997c3831c6f9aa8be636e2feb9a152a26"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices_v4.yml",
+          "sha256": "16372ca7e8914741135ed7ed6b61ee56b6645d76e4d331dc0d930308f974dad3"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices_v5.yml",
+          "sha256": "00bbd60711b6167345c8191fbe9e0c6ffa561768b902db9d17d706ac4129f3da"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_energy_and_prices_v6.yml",
+          "sha256": "e23f60c5519131bfe96642e83d98d6bd2f5776aa05a894e93582d3e675237d53"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_frequency_v5.yml",
+          "sha256": "040086f9dfc2688527b80e887e29c42f4d7d84546bbe3ac426fe94c5c1d7e196"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_frequency_v6.yml",
+          "sha256": "dfbe10d75c9efd084d5dd177509b0d56b29a5beff925b7cce8f8181bc33dfdfe"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_railways.yml",
+          "sha256": "9e8291999c6d52c2e654b661a06142a214ba3ffedeb5c7bbd4c482ff475de5ae"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/fetch_uk_roads.yml",
+          "sha256": "9a66ebafa111908076a915d61e047a4b392213b565f02a2b03e65035560fb04c"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": ".github/workflows/step1_fetch_pvlive_solar_candidate_v6.yml",
+          "sha256": "f3cc3a6848297ba0c8a50e7718ba98cfd630e6c33a9c18c311e1ae6d63a2f97d"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_elizabeth_linev6.yml",
+          "sha256": "c5afa338371c46d3f06738815705227980dbc5e368ec655d3008a5a550e27083"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_eurostarv6.yml",
+          "sha256": "dbd70bc4af8789246ec947ab2dff4a47103eb54f2a8eb7209787975919e65f62"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_global_portsv6.yml",
+          "sha256": "abd0d48dcb7ae9cd634d3a035fc4a76ac427843fb9968e157d31481f2afaf16d"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_motorway_servicesv6.yml",
+          "sha256": "241ccdadb08f08b1fca6bcc12f68f3f29938619c89754b31e13c261508afd314"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_stadiumsv6.yml",
+          "sha256": "2aa365b26ca8cfceff5e0085cf3ab227fe47906c0b19e8afaf394e39a5d39ee7"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/.github/workflows/fetch_subsea_data_cablesv6.yml",
+          "sha256": "781eafc36fefc9fd3eaf72979a18a2532b72950df5ad23a3b615cb01baec8d56"
+        },
+        {
+          "repository": "globalgrid2050",
+          "path": "repd_grid_atlasv6/scripts/fetch_11kv_ukpnv6.py",
+          "sha256": "15517830d2c3375ed9036fe3fa18a2096082ef13cf9524adc3d59fe837881eff"
+        }
+      ],
+      "promotion_gate": "Recorded offline fixtures, schema contract, freshness and failure handling",
+      "status": "candidate only; not an extracted or runtime-proven module"
+    },
+    {
+      "candidate": "engines",
+      "purpose": "Reusable search, ranking and geography calculations",
+      "evidence": [
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/plans/engine-improvements-roadmap.md",
+          "sha256": "748181b9a9e00b03be05736a713f7d8a233b390c4dcc058c5037049ea486c489"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/tooling/official-frontier-engine-v4.mjs",
+          "sha256": "3429eec4b79a62aef868562c079145ef41f60cc7ba8efcf7885909ba4ff9a4ba"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608311800-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608311816-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608311858-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312018-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312037-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312056-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312109-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312114-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312145-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312202-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312212-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312244-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312337-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202608312339-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609012326-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609020010-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609020025-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609020552-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609020611-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609021945-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609022308-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609030009-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609031308-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609032159-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609032251-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609032329-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609040044-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609040144-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609050200-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609050216-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609050233-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609050309-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609060213-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/202609060232-pipelinenews/data/202608311800-grid-distance.json.sha256",
+          "sha256": "a915c41f2953cb1963e2b9ef181c6051106cda484b842c9911a14e967d0d3f6b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-distance-column/build_payload.py",
+          "sha256": "6a39dec304687cdcea33b72828e13470050b0ae6be338d66be44e76f8954a383"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-distance-column/data/{GEN}-grid-distance.json.sha256",
+          "sha256": "adff7fb63f7bc4d29d736b52cb85beac2d0fcd1f05451260869fa0fd966dda1e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-distance-column/make_cartridge.py",
+          "sha256": "7e1e6d56e2cb22f0d855c8a353c0db87c441dad43abba048acfcf2f7f75c873f"
+        },
+        {
+          "repository": "gridatlas",
+          "path": ".github/workflow-archive/202608301321-hostile-amnesia/202608291818-build-place-postcode-search.yml",
+          "sha256": "e1ce355dbdf76f7afb7d9ca70721edadf5a7d8b7267cd1ed4e8ed98bc68dc108"
+        }
+      ],
+      "promotion_gate": "Pure inputs/outputs, captured dependencies, parity against current app",
+      "status": "candidate only; not an extracted or runtime-proven module"
+    },
+    {
+      "candidate": "packages",
+      "purpose": "Cartridge-sized app features",
+      "evidence": [
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/modules/attribution-ledger.mjs",
+          "sha256": "97e6fe4b74a3b817417738859e6d2747956765345a8d62cdbc4f08f2e06c571e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/modules/discrepancy-view.mjs",
+          "sha256": "faf89dcb0a686edba96a6c1d45ed5d120955c418a2774efd5321cf183f3ae8cd"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/capture-recapture.mjs",
+          "sha256": "3fc484a6fb37949d9ad4d1ab8a4f7e0e884bfc30473643b65fedd1710d6326f4"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/credibility.mjs",
+          "sha256": "9691f43201cffc1066e5c45097fb4b8ca18db11a4414148ea2b9e0c7fa98662b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/discovery-ledger.mjs",
+          "sha256": "d3dba4110c1d6a342f17c6217ae45b9429df27abef6072d736e7b530adf3ab96"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/matcher-bridge.mjs",
+          "sha256": "d4010a142675b46702c833a6e48f60076c90f1ca945a7b8a85bb9b94cb452016"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/mention-normalizer.mjs",
+          "sha256": "7204eb918c07972acf0e36a31556f0c43516419ff4b8aeb2df4a78c2bc37f19a"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/modules/query-planner.mjs",
+          "sha256": "0e34c18dabc30e65be613d84b7b7560ed9113b35768f424aa882f30a7092572f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv5/modules/browser-projection.mjs",
+          "sha256": "a67707370b2258c63709301938e2c8d62845b513af8243597ebb83121f7a8bb4"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv5/modules/event-to-capability-rules.mjs",
+          "sha256": "1d05c4a8b4c27a99f75fd7df1bd97d1df4da3e00d034e5973685cac03c276eda"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv5/modules/evidence-reconciliation.mjs",
+          "sha256": "9a6854ce9f7e2eec9916ac82d28ab3eda91e35213fc8b8a62ce63e1d8827047b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv5/modules/market-pain-vocabulary.mjs",
+          "sha256": "728a48405d1e4b1fc9ff0c671c707fb29b5c4fc77035744fd6bef5663e15d22d"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv6/modules/data-centre-identity.mjs",
+          "sha256": "28b436e41b74c4d3648de01344c6ef2738cf6b720296683378673d7cda25d7c0"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv6/modules/source-policy.mjs",
+          "sha256": "811b5df0f43b1437006a89f785c0a014fe3630c82f2814fa22b33eb81d58373e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/objects/modules/sha256/ae4bb559312e84d7cdcb69dfee444644b328c370e198d5939ff8abeca92d6235.js",
+          "sha256": "ae4bb559312e84d7cdcb69dfee444644b328c370e198d5939ff8abeca92d6235"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/bbc-rss-pipeline-model.mjs",
+          "sha256": "42e4bbba938e6efb5701e0a6ab68e9c2a736e69d817dd506137cc8a376896f35"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/bbc-rss-pipeline-panel.mjs",
+          "sha256": "d69292c6294d58406f841238743ba490e72c26b9482457c07aeb4261c660002f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/coverage-join-audit.mjs",
+          "sha256": "71ad748649f97b9689a72598711db91123d2b8b5e4a9f9e40b04537aaaa23e37"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/provisional-identity.mjs",
+          "sha256": "a8720b0cbabd3eb0f19418e3ec174192a1514a9af10eefd941115dcd2577b42c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/provisional-pipeline-panel.mjs",
+          "sha256": "617a4d6164536b416ddf97ecadd4d7fd410ee05650a4fdfa96ab48ea245c0f75"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/reported-project-panel.mjs",
+          "sha256": "20ff38d97a87d81232c46ac65944e852c76269d7c59d5222ba14c96adae505b4"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "cartridges/reported-project.mjs",
+          "sha256": "9e8eab783dffe76b5d2224fb62d8d4bbb0675550e449860bd5b937ec280a6aca"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "releases/javascript/202608271329-atlas-v8-deep-link-cartridge.js",
+          "sha256": "d8e997acea1ed6c628e4d69f27653a5fe9a21bb459ff95d4ee0a7d040b431ff7"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/build-bbc-rss-package.mjs",
+          "sha256": "ac62a9f7a7edc81a4fc0fad87c658975839d1e62ff14097295de936d7a4dd73c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/build-provisional-package.mjs",
+          "sha256": "5a5e5783c5bd7fb107e13d9d479ba41ffdd4ffaa631f3e61d01a69b721bfb746"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/atlas-live-handoff/assets/{GEN}-atlas-pointer-deep-link.mjs",
+          "sha256": "393d794841030929e70c163802da1589c5b6717c302f6da53d968a6ddd037649"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/bbc-rss-intelligence/assets/{GEN}-bbc-reported-project.mjs",
+          "sha256": "9e8eab783dffe76b5d2224fb62d8d4bbb0675550e449860bd5b937ec280a6aca"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/bbc-rss-intelligence/assets/{GEN}-bbc-rss-pipeline-model.mjs",
+          "sha256": "2d7121bebab68d2cfe162b946977eef57d508365b50735eea9cb4e32398e2eb3"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/bbc-rss-intelligence/assets/{GEN}-bbc-rss-pipeline.mjs",
+          "sha256": "b9d39ad8b98ad57e6c7e4261a6b3c538087153c65594e0d0797ba29198e54b44"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/capacity-range-filter/make_cartridge.py",
+          "sha256": "680f2715b50686cac8b566395b6edd71b31a1803c226867ccfd9c3eb62ee203f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/gb-electricity-context/assets/{GEN}-gb-electricity-context.mjs",
+          "sha256": "ee732063cc657665d856f59b416150f02a6c2813e6e73d016dce641319be28f6"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/gb-electricity-context/sync_payload.py",
+          "sha256": "ace31c1ab0a338dc6267c803f074d2065a6c6fc75e3c6f44f361503ff6afb039"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-actions-inline/build_payload.py",
+          "sha256": "71954cc90b4fb4a9fc6fa44a483af7521de7eb3e4164219507f56f770f77b952"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-actions-inline/data/{GEN}-substation-33kv.json.sha256",
+          "sha256": "92c96900d6be14343f894f76cc532b33e8353b7aeb3069c21f3c28f83fd0a432"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-actions-inline/make_cartridge.py",
+          "sha256": "6f52d9dd2fb88b69f3dd1f1bd3094e7076734962e998866ea636bfbf0fe74a5a"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-proximity/NEXT.md",
+          "sha256": "280cf516c0a712b685e0fdad9d4685f78b1b1db698ae78bef79514d3148036fc"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-proximity/assets/{GEN}-grid-proximity.mjs",
+          "sha256": "aee81376b86ecb580ad084ba9a402f1d5e863c4d4bce92f73be321dbb9e53f26"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-proximity/build_payload.py",
+          "sha256": "6d1e5c09275aa5e5f8625e8e36080d1ac688143abe0bc40923eb34e68953b989"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-proximity/data/{GEN}-grid-proximity.json.sha256",
+          "sha256": "a55a7b9ba101d3df37a80b32dd4d60072d7004ce76908e0f01e05787614edd03"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "tools/intelligence/cartridges/grid-proximity/verify_widen.py",
+          "sha256": "57d5b1e03896dacdc06b7a04d56ca03c08c9659bd0b81fc8f758ae69bdd16542"
+        }
+      ],
+      "promotion_gate": "Explicit exports, dependency closure, immutable source SHA and app integration proof",
+      "status": "candidate only; not an extracted or runtime-proven module"
+    },
+    {
+      "candidate": "data",
+      "purpose": "Versioned offline datasets and manifests",
+      "evidence": [
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251528-PipelineNews/release.json",
+          "sha256": "92c91acb504b23e1f1d3430ddda0e88883551d457a93530a2a60ced1d9f00ea0"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251622-PipelineNews/release.json",
+          "sha256": "8dbc0a605cb642705688f057121669bbbe5427363fbe11816bed2400d40e1914"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251636-PipelineNews/release.json",
+          "sha256": "303d07ad6be01dcd8e35cf3acf2941a0be166e12cd3a4a83f65b5eb240c1d53e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251651-PipelineNews/release.json",
+          "sha256": "3ec4479c655e836358d8dd51ebf484fad80ee21629d4814ad6ea3ca62f38553f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251700-pipelinenews/release.json",
+          "sha256": "a80f1b92a2d0dc0001e5fd0b314e47786e805492f2f7deb6e4e71a00ea733ea9"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251701-pipelinenews/release.json",
+          "sha256": "6b83f51233de8d7f771c9072555bfb43a958febdfd527f0adee1f88c34e2b1b8"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251750-pipelinenews/release.json",
+          "sha256": "273ca124b9d2898d4836003685ed88a236d7312eb340a30eb021a4848e00e592"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608251929-pipelinenews/release.json",
+          "sha256": "9cea9ffe8434897b8c05c086d5bf2877af25e0e5ff42739c68c9e7c8f4c70f71"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/contracts/release.v9.1.json",
+          "sha256": "bc21070f44aae1d32da333e4954816acd907aa8c9fa9cb639c64d651f7fd4259"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/contracts/release.v9.5.1.json",
+          "sha256": "4137a31477be33a04b6ad5406d7cd13cefec1be8d84a94e23997c129c82076f1"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/bess-part-001.geojson",
+          "sha256": "70d936864c973c342729b37c6eb81151a9d2965e7fa2b6dff0cd998635c3581a"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/bess-part-002.geojson",
+          "sha256": "791dbb6485e5161f1157c058dedf5221633042a5898206b842672e3b0b5f5d48"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/bess-part-003.geojson",
+          "sha256": "190d42c2ac743844fca134cf80ba3307e96d1dace175b1d855ccac26c8e5ad07"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/bess-part-004.geojson",
+          "sha256": "27275a795cf4ea9e17d8b71ce3e695b421d96f04954d9c532e73d34388161951"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-001.geojson",
+          "sha256": "2c66e688e0966d0c8907f31d48811a86a34605c266c5bae11ec4468ae92ccf86"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-002.geojson",
+          "sha256": "4b07ae35614e386c4160b9f0139ed6c6de5d749f0359e40b2fb006c4a62e6f45"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-003.geojson",
+          "sha256": "b51bd20c614a779ce9926947444b19e3e048d6d9a6c579f36e93e3ea824e06a9"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-004.geojson",
+          "sha256": "7d3fff522ceca3a8f71568a44d9b9e51cc9acd958312bc154663de5d7ab9f512"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-005.geojson",
+          "sha256": "067e74aac181909807e9383d7a316f8ef602fb4a339a1f6365416fa9d2d6a107"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-006.geojson",
+          "sha256": "e252687e29d7d2450f2e0fac3c27ed14bc760897cdd6676697c69830898a19c8"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-007.geojson",
+          "sha256": "f557f0e54aea75c5fd29527a9a15bcabfc261c87d6e82087604c18ca5c556c70"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/solar-part-008.geojson",
+          "sha256": "bf9d31c63334b1525d1d5a9672fb093f38716278e33a21f7837f4188c5ee35de"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_offshore-part-001.geojson",
+          "sha256": "b0bb0b5fd7b00ae4d94f14c8a20ad9519867e762d339968434c82f4263a0c452"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_onshore-part-001.geojson",
+          "sha256": "bea59e1e17acef821616936763de2e9cda33ca8914d2451c7242352c16a6b8ba"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_onshore-part-002.geojson",
+          "sha256": "88a10b117c157d312d8142515ff4935141b70451338495dbaf28c5d59ce96cb3"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_onshore-part-003.geojson",
+          "sha256": "430eb076f6dc8d4fcb3df819df47e3664c0b291dda604e2dd4d59978f051b09c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_onshore-part-004.geojson",
+          "sha256": "9eff2764c9ee64837af4b417c620b25ba13c132cb3c6f5bebbdcd8c11ef24a4b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/atlas/wind_onshore-part-005.geojson",
+          "sha256": "fdb27b58dd70cde5257bf2296b227d1dc181dabb7261926f7ef3f6102ae2b887"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/build_manifest.json",
+          "sha256": "67976a1bbcaf383ed7121b13060db3b864db9ce33dfc721a88b59c8ca8b8e06c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-001.json",
+          "sha256": "6e72d36a8f880bfc39274221edf58d1b895202f01f2e56aae001ad25cb3b337d"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-002.json",
+          "sha256": "a2ba3598af8ff45726587b3a498c0f6a433ae007ec9eadbd5bfc682b7dca4b2e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-003.json",
+          "sha256": "6f012e9251433e0d32095b2df75ae1c988a813a14647debe16c057dee550d23b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-004.json",
+          "sha256": "1cdc7405098c85a477dd156930c4503ef7850ff005d1ec85a69928f10db6b7f5"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-005.json",
+          "sha256": "43988789140bf2211263ffe49b756bc8f7f4cd69531b2e91c56b2e7c2a90bcae"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-006.json",
+          "sha256": "e2c4d0c29e622270260e8fa71c1efae260e84fd3c9ebfa31b7dbf7bfe3da2d69"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-007.json",
+          "sha256": "8f2b2d2d74a031f459b94e626e288c11c148629e955f97ef688a27eb1a5e2c59"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-008.json",
+          "sha256": "f3c0dff755bc657c41b3e04305403bbcfbf94be5d893e85309faf9dd7cb1fa92"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-009.json",
+          "sha256": "a9427f109b7ad5ee881628fcbde3602daab62896e8517922ff68d2efe6a23b15"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-010.json",
+          "sha256": "57145897a6a457f3bfb58f431d7bfa6a75dd63bfd2708eb56c3802391847c6b3"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/202608260159-pipelinenews/data/v9.1/projects/part-011.json",
+          "sha256": "e79c4eb42d1d366f01f8f2a941d92ff231b8ea14c2e40a2677a89601926938d1"
+        }
+      ],
+      "promotion_gate": "Stable IDs, provenance, licence, freshness, deduplication and join coverage",
+      "status": "candidate only; not an extracted or runtime-proven module"
+    },
+    {
+      "candidate": "verification",
+      "purpose": "Regression oracles for PipelineNews and Atlas handoff",
+      "evidence": [
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflow-archive/20260830-email-storm/202608301150-repair-pages-historical-source-attestation.yml",
+          "sha256": "d64ac0730f6845e7b4e76ce642224e47c8cb843114fa95895932b6b77053978d"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflow-archive/20260830-email-storm/202608301153-repair-pages-historical-source-attestation-v2.yml",
+          "sha256": "6f41ba60913f5a1ad16e4e071c3c106273742473af25d730780e27c1df0412cd"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271457-mobile-ui-comparator.yml",
+          "sha256": "84a81d82e6080be096b8b29272073d44dd572087a5a46fcf5c1190661d0c1c32"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271600-mobile-ui-comparator.yml",
+          "sha256": "b25b124098bb00472f8e156a26ef2d860d4fb21309ee647c3c6d13a9a60e64ed"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271620-mobile-ui-comparator.yml",
+          "sha256": "cf72db7a7f3b131f730f8e2da10765c2e153a51bde73e79af8ba0531de64319b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271631-mobile-ui-comparator.yml",
+          "sha256": "1b30f8704dc58bdba14b510aae16befddbe7f823326c779637a5979bdaf456f4"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271638-mobile-ui-comparator.yml",
+          "sha256": "19a97ba41da9ea9ecbddf19c9a4f19a2dab03928f88c0935e7f1054d880d4ce1"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": ".github/workflows/202608271656-mobile-ui-comparator.yml",
+          "sha256": "a65d0eea94c0a31f9610808b6052a15f7a22f391c7070b76d887c93727015ecc"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/analytics_v1/tests/check-storage-contract.mjs",
+          "sha256": "8d58ddf4677e57ac09e90c74fb3706f762af94fe94a0e69f18e928858158aa81"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/analytics_v1/tests/run-parquet.sh",
+          "sha256": "5547345b95d93134f1b3ebf2302f8b2c6203ddf76b461ec972e264bb9c84d257"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/analytics_v1/tests/run-storage-contract.sh",
+          "sha256": "1ef1e496295293f74d372b3f8ab7bc7a8107eed7dacd1d74f1dd989ecb5e0961"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/analytics_v1/tests/verify_parquet.py",
+          "sha256": "c34759831607159e0904fccafc8c7c43d308dc89b42b3b486e62cd9827078aab"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608251929-pipelinenews-closure.json",
+          "sha256": "1c2b48ccd24e3d7793acf6e44ae3aff678cc40b72a9755319be10bd57bfaec8e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608251929-pipelinenews-pipeline.json",
+          "sha256": "eec17828332f2b66110b13a9055d49257be46e4780debc2fa8d0dc8aebebc615"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608251929-pipelinenews-preview.json",
+          "sha256": "ed55a5cbcb52200baf93c4359da5cf29c19021e05ef912d2df9f118d21ed7246"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608260159-pipelinenews-closure.json",
+          "sha256": "a6e8029b9ee3bc9a94cd2d5e603c28049ea64622fa8fc38d35905c132152411f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608260159-pipelinenews-pipeline.json",
+          "sha256": "bd569f32fa5131e52312499960d0b635fa32bf883af996c1306d83ca36d8e1ad"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attestations/202608260159-pipelinenews-preview.json",
+          "sha256": "5456bd8478fbe35bc52d2829ae97004625bcccf6d2a271bdb72605324d9347bc"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/data/charge-fixture-proof.json",
+          "sha256": "4a5e12b8662552979a976f4fded3c9e1a3f72d721fe1e6d94924981847d53494"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/data/discrepancy-fixture-proof.json",
+          "sha256": "6d19fa33df9a32ada0cbeb96bc6e05055cad6889a1ba901df44a77096f925fd1"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/data/register-fixture-proof.json",
+          "sha256": "8e8127484e26b9971d4f22a91da0dd42fb46efb902bf4569f06c667a07a031df"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/scripts/build-charge-fixture-proof.mjs",
+          "sha256": "e303c3dccd15972acd88e92d14d1813bcb628363ded62317759370bb8f34797c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/scripts/build-discrepancy-fixture-proof.mjs",
+          "sha256": "5f8cae395ee7eb2e5413ee6b788521a7f2e75ce65da7c9e64981fab078ccb30b"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/scripts/build-register-fixture-proof.mjs",
+          "sha256": "a91598e8bac0a39c4b53091ec8054e35ef12964be558d29963a0560d6ef3e18c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/tests/check_batch5_attribution.mjs",
+          "sha256": "c97b3f66bc2c02397cc5e31fe9551e18f20cc9220445598c98653baa0d9087e2"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/tests/check_batch6_registers.mjs",
+          "sha256": "5101953f9d3a06a85a861e9d000b903633aed806ebfe7582146b1a4cdc3f7d17"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/attributionv1/tests/check_batch7_product.mjs",
+          "sha256": "fe1c739c517f72fa84520656b2f15cac765689b850508d04f0b97a16e2bee232"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/consumer_v1/tests/run_consumer.sh",
+          "sha256": "a24914a1f0f535310cb8e8f6b187380a6521c8a0991ecc902d80d93dce9ac876"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/consumer_v1/tests/verify_consumer.py",
+          "sha256": "a4832d1ea1fdd1e6ad2188735172254e81076d6ebf91e0db6656265ceaa86407"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/data/official-source/latest.json",
+          "sha256": "1357d4ec56300d11978106b4dde73363e10e542da544e0acc02f73f10023a7f9"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/tests/check_batch1_schema.mjs",
+          "sha256": "7e3658552497940ceb510af0aa0e2d1ae455076d6b79046cfaa0e03f4b4ffca5"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/tests/check_batch2_planner_adapters.mjs",
+          "sha256": "8e8e61716e58f2bf30cd3a6c2b16c312fe0b380073aa97c69f06f332224e942f"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/tests/check_batch3_normalize_credibility.mjs",
+          "sha256": "6556dd7a00f0c1f22891abc3ac3ddcfcf8ca12d1bddea428ccaca55cdf6db54e"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/discoveryv1/tests/check_batch4_binding.mjs",
+          "sha256": "8027068ecf79ba84e1e3cd0656dc3035bb134f5e5dd1997dc897cd0f45d32ac4"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv1/tests/check_newsv1.mjs",
+          "sha256": "274458aa738990ec9fbc8b8170b4aa68d9a25be79c33982bd7d8ec42b1458974"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv1/tests/run_newsv1.sh",
+          "sha256": "586289e7800d402b457b5f182b4a2ed6fec3ca03293cea25fafec771be2e2594"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv2/tests/check_newsv2.mjs",
+          "sha256": "ccee6b7621b733a1f6c434fb34eb4904f96960fe8b23ff95363f39dbd9c6195c"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv2/tests/run_newsv2.sh",
+          "sha256": "e04ef4236788b87620133350e40f72755456a1291606904b2e03e2e601b4bd6d"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv3/tests/check_newsv3.mjs",
+          "sha256": "95fe89324aaae117d0dfc88c1228f772833f53f92c20178d0466a48a1eec0080"
+        },
+        {
+          "repository": "pipelinenews",
+          "path": "archive/202608261547-pipelinenews/newsv3/tests/run_newsv3.sh",
+          "sha256": "b0dab3ab6a8ed2076b891c454a81c308ca19231fc53cfd57bbbd97a50f79ab80"
+        }
+      ],
+      "promotion_gate": "Reproduce authoritative baseline and preserve known failures",
+      "status": "candidate only; not an extracted or runtime-proven module"
+    }
+  ]
+}

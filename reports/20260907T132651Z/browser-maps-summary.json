@@ -1,0 +1,15 @@
+{
+  "updated": "2026-09-07T13:22:42.700042+00:00",
+  "campaign": "285acc8a68e1c8fa20120ae7bd159d7a0eba5247fd3cd61e0b07c0837ddcdd81",
+  "inventory": 7680,
+  "tested": 4,
+  "complete": false,
+  "counts": {
+    "ENGINE_NOT_CONFIRMED": 4
+  },
+  "inputs": {
+    "pipelineURL": "https://globalgrid2050.com/uk_renewables_pipeline/202609071221/",
+    "pipeline_sha256": "c9eda8a1c895b38a05d3d823853e7bd497e25c2ef77495d50a85cb46125ad9b8",
+    "atlas_pointer_sha256": "f9261b56d06178046bcdb5169ca7d5f439e3dd480ad887f8da42a66bfcd364d1"
+  }
+}

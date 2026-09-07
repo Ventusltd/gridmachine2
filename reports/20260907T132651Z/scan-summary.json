@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-09-07T13:26:51.295620+00:00",
+  "finished_utc": "2026-09-07T13:26:54.477773+00:00",
+  "root": "/mnt/toshiba",
+  "counts": {
+    "directory": 12798,
+    "file": 38816,
+    "symlink": 200
+  },
+  "totals": {
+    "files": 38816,
+    "logical_bytes": 1063110594,
+    "allocated_bytes": 1158434816
+  },
+  "scan_errors": [
+    {
+      "path": "/mnt/toshiba/lost+found",
+      "error": "[Errno 13] Permission denied: '/mnt/toshiba/lost+found'"
+    }
+  ],
+  "method": "Recursive lstat, same filesystem, no symlink traversal. Live scan, not atomic; file content not uploaded. Inventory lists all accessible entries, including hidden names.",
+  "coverage": "Toshiba inventory only; SSD repos/caches excluded from inventory. storage.json separately accounts configured SSD worker paths."
+}

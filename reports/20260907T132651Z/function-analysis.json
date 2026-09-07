@@ -1,0 +1,10 @@
+{
+  "version": "94be525823df5fc70d92f017b0e4a02d3987e0e2b71d4dee8178470ffa7baa6f",
+  "queued_before": 2983,
+  "processed": 100,
+  "functions": 4236,
+  "parse_errors": 1,
+  "workers": 2,
+  "remaining": 2883,
+  "total_functions": 126364
+}

@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-09-07T13:24:14Z",
+  "scope": "catalogued current files in configured repositories; historical functions indexed separately",
+  "catalogued_logical_bytes": 5854054941,
+  "data_logical_bytes": 5429170785,
+  "unique_data_bytes": 2064054946,
+  "data_files": 12859,
+  "processed_this_cycle": 20,
+  "profiled_unique_hashes": 460,
+  "pending_unique_hashes": 2249,
+  "review_or_error_count": 0,
+  "limits": [
+    "Logical bytes include duplicate versions; not Toshiba disk usage",
+    "Path-based roles are hypotheses, not proven architecture",
+    "No arbitrary 21.46 GB total assumed",
+    "Profiles never execute mined code"
+  ]
+}
