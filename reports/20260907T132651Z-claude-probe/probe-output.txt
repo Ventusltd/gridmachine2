@@ -1,0 +1,29 @@
+CLAUDE REPORT PROBE  2026-09-07T13:47:14.438Z  over C:\Users\vikra\gridmachine2\reports\20260907T132651Z
+json files parse                   14 ok
+inventory rows                     51814 in 130 parts; README claims 51814 -> MATCH
+scan-summary entries               51814 (dirs 12798, files 38816, symlinks 200) -> MATCH inventory
+export manifest                    150 listed; 150 hash MATCH; 0 missing; 0 drift
+maps campaign pipeline input       c9eda8a1c895 vs live c9eda8a1c895 -> SAME BYTES  (https://globalgrid2050.com/uk_renewables_pipeline/202609071221/)
+maps campaign atlas pointer        f9261b56d061 vs live root f9261b56d061 -> SAME BYTES; live root generation 202609060259
+maps campaign progress             4 of 7680 tested, complete=false, counts {"ENGINE_NOT_CONFIRMED":4}
+  case 9873                        ENGINE_NOT_CONFIRMED | gen 202609060259 | identity RESOLVED/true | links 0 nearest_km null | rendered answer yes
+  case 13429                       ENGINE_NOT_CONFIRMED | gen 202609060259 | identity FAILED/false | links 0 nearest_km undefined | rendered answer no
+  case 13432                       ENGINE_NOT_CONFIRMED | gen 202609060259 | identity FAILED/false | links 0 nearest_km undefined | rendered answer no
+  case 2472                        ENGINE_NOT_CONFIRMED | gen 202609060259 | identity RESOLVED/true | links 0 nearest_km null | rendered answer yes
+layers campaign progress           4 of 60 tested, counts {"LAYER_RENDERED":2,"LAYER_ENABLED_NO_FEATURES_IN_VIEW":2}
+  vector v9.146 sld-sandbox cartridge present (8916fa66f2ca)
+  vector v9.145 place-global-search present (15f324e5c279)
+  vector PN v9.8 interconnector partition NOT FOUND by hash (d13d6c24754a) - may be held under a path, not a content hash
+  vector register parquet          NOT FOUND by hash (174040c37f3d) - may be held under a path, not a content hash
+  vector data-interconnectors csv  NOT FOUND by hash (0ea612d86962) - may be held under a path, not a content hash
+  vector interconnectors.geojson   NOT FOUND by hash (50fb06803d45) - may be held under a path, not a content hash
+interconnector rows in inventory   0
+attention                          true - 8 reasons
+                                   globalgrid2050: local HEAD differs from fetched remote HEAD; tests must identify which they cover
+                                   pipelinenews: local HEAD differs from fetched remote HEAD; tests must identify which they cover
+                                   gridatlas: local HEAD differs from fetched remote HEAD; tests must identify which they cover
+                                   gridatlas: remote CI 34123493799 202608312212 GridAtlas cartridge proof concluded failure
+                                   spiders: local HEAD differs from fetched remote HEAD; tests must identify which they cover
+                                   data-gridatlas: remote CI 34100767450 202608301931 Layer fidelity, V8 origin vs V9 delivery concluded failure
+                                   data-gridatlas: remote CI 34020600176 202608301931 Layer fidelity, V8 origin vs V9 delivery concluded failure
+                                   https://ventusltd.github.io/pipelinenews/: HTTP check failed
